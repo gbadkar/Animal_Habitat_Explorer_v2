@@ -1,0 +1,6 @@
+{
+  "name": "Animal Habitat Explorer",
+  "description": "An interactive world map scavenger hunt and educational mini-games helping elementary school children learn about animal habitats and adaptations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
